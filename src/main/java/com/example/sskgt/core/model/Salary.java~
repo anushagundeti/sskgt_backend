@@ -1,0 +1,4 @@
+package com.example.sskgt.core.model;
+
+public class Salary {
+}

@@ -1,0 +1,4 @@
+package com.example.sskgt.api;
+
+public class PingController {
+}
