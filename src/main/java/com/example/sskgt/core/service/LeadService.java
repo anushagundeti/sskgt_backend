@@ -1,6 +1,6 @@
 package com.example.sskgt.core.service;
 
-import com.example.sskgt.api.dto.LeadRequest;
+import com.example.sskgt.api.dto.LeadRequestDTO;
 import com.example.sskgt.core.model.Lead;
 import com.example.sskgt.core.repository.LeadRepository;
 import org.springframework.stereotype.Service;
@@ -16,7 +16,7 @@ public class LeadService {
     }
 
     @Transactional
-    public Lead create(LeadRequest req) {
+    public Lead create(LeadRequestDTO req) {
         Lead lead = new Lead();
         lead.setFirstName(req.getFirstName());
         lead.setLastName(req.getLastName());

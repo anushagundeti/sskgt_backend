@@ -1,0 +1,25 @@
+package com.example.sskgt.api.controller;
+
+import com.example.sskgt.api.dto.EmployeeRequestDTO;
+import com.example.sskgt.core.service.AuthService;
+import com.example.sskgt.core.service.EmployeeService;
+import org.springframework.web.bind.annotation.*;
+
+@RestController
+@RequestMapping("/api/auth")
+public class AuthController {
+
+    private final EmployeeService employeeService;
+
+    public AuthController(EmployeeService employeeService) {
+        this.employeeService = employeeService;
+    }
+
+    @PostMapping("/login")
+    public String login(@RequestBody EmployeeRequestDTO dto) {
+        boolean valid = employeeService.validateAdminCredentials(dto.getEmail(), dto.getPassword());
+        if (!valid) throw new RuntimeException("Invalid email or password");
+        return "Login successful";
+    }
+}
+

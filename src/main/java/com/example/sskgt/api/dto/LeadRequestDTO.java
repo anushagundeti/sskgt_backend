@@ -4,7 +4,7 @@ import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 
-public class LeadRequest {
+public class LeadRequestDTO {
     @NotBlank @Size(max = 100)
     private String firstName;
 

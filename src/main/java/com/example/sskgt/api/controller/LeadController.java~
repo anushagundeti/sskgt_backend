@@ -1,4 +1,4 @@
-package com.example.sskgt.api;
+package com.example.sskgt.api.controller;
 
 import com.example.sskgt.api.dto.LeadRequest;
 import com.example.sskgt.core.model.Lead;

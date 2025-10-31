@@ -1,6 +1,6 @@
 package com.example.sskgt.api.controller;
 
-import com.example.sskgt.api.dto.LeadRequest;
+import com.example.sskgt.api.dto.LeadRequestDTO;
 import com.example.sskgt.core.model.Lead;
 import com.example.sskgt.core.service.LeadService;
 import jakarta.validation.Valid;
@@ -21,7 +21,7 @@ public class LeadController {
     }
 
     @PostMapping
-    public ResponseEntity<Lead> create(@Valid @RequestBody LeadRequest request) {
+    public ResponseEntity<Lead> create(@Valid @RequestBody LeadRequestDTO request) {
         Lead saved = service.create(request);
         return ResponseEntity.ok(saved);
     }
